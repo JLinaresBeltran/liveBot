@@ -1,0 +1,15 @@
+# LIVEBOT - Python Dependencies
+
+# Exchange APIs
+ccxt==4.5.17
+
+# Data Manipulation
+pandas==2.0.3
+numpy==1.24.3
+
+# Technical Analysis
+TA-Lib==0.4.28
+
+# Additional utilities
+python-dotenv==1.0.0
+requests==2.31.0

@@ -1,0 +1,44 @@
+{
+  "training_config": {
+    "train_period": "2020-11-13 22:00:00 to 2024-12-31 23:00:00",
+    "test_period": "2025-01-01 00:00:00 to 2025-11-12 21:00:00",
+    "train_samples": 26612,
+    "test_samples": 5697,
+    "features": 18,
+    "xgb_params": {
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "random_state": 42,
+      "n_estimators": 200
+    }
+  },
+  "validation_results": {
+    "V9v5_Bullish": {
+      "accuracy": 0.5318588730911006,
+      "precision": 0.5996338114128776,
+      "recall": 0.5918674698795181,
+      "f1": 0.5957253296953161,
+      "test_samples": 5697
+    },
+    "V8_Lateral": {
+      "accuracy": 0.5318588730911006,
+      "precision": 0.5996338114128776,
+      "recall": 0.5918674698795181,
+      "f1": 0.5957253296953161,
+      "test_samples": 5697
+    },
+    "V3_Bearish": {
+      "accuracy": 0.5318588730911006,
+      "precision": 0.5996338114128776,
+      "recall": 0.5918674698795181,
+      "f1": 0.5957253296953161,
+      "test_samples": 5697
+    }
+  },
+  "timestamp": "2025-11-13T11:39:46.900678",
+  "note": "Models trained on 2020-2024 data, validated on 2025 data"
+}

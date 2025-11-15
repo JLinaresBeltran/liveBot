@@ -1,0 +1,62 @@
+# Variables de entorno y credenciales
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Dependencias de Python
+venv/
+ENV/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs y resultados temporales
+logs/
+results/
+*.log
+
+# Datos temporales
+data/
+temp/
+tmp/
+
+# Modelos entrenados (archivos grandes)
+*.pkl
+*.h5
+*.joblib
+models_5y_trained/
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+
+# Archivos de configuración local
+config/.env*
+!config/.env.example
+config/local_*
+
+# IDE específicos
+.claude/
+.claude_assistant/
